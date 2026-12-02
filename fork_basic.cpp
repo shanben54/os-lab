@@ -1,3 +1,4 @@
+//对fork进程分支进行测试
 #include<stdio.h>
 #include<unistd.h>
 #include<sys/types.h>

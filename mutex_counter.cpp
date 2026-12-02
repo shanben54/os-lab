@@ -1,3 +1,4 @@
+//测试竞态和锁
 #include<stdio.h>
 #include<pthread.h>
 
@@ -19,6 +20,6 @@ int main(){
     pthread_create(&t2,NULL,work,NULL);
     pthread_join(t1,NULL);
     pthread_join(t2,NULL);
-    printf("count=(理论上2000000)%ld\n",count);
+    printf("count=(理论上2000000)%ld\n",count);//没有锁会竞态导致count偏小
     return 0;
 }
