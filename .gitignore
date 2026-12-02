@@ -1,6 +1,8 @@
-*.o
-*.out
-mysh
-test1
-test2
-test3
+# 忽略一切，只跟踪源码（编译产物永不入库）
+*
+!*/
+!.gitignore
+!*.cpp
+!*.h
+!*.hpp
+!*.md
